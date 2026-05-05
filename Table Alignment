@@ -1,0 +1,33 @@
+
+Sub get_table_metrics()
+
+    Set tbl = ActiveWindow.Selection.ShapeRange(1)
+        
+    Debug.Print "tbl.Top = " & tbl.Top
+    Debug.Print "tbl.Left = " & tbl.Left
+    Debug.Print "tbl.Width = " & tbl.Width
+    Debug.Print "tbl.Height = " & tbl.Height
+    
+    Debug.Print "tbl.table.columns(1).width = " & tbl.Table.Columns(1).Width
+    Debug.Print "tbl.table.columns(2).width = " & tbl.Table.Columns(2).Width
+    Debug.Print "tbl.table.columns(3).width = " & tbl.Table.Columns(3).Width
+    Debug.Print "tbl.table.columns(4).width = " & tbl.Table.Columns(4).Width
+    Debug.Print "tbl.table.columns(5).width = " & tbl.Table.Columns(5).Width
+    
+    
+End Sub
+
+Sub align_table()
+
+Set tbl = ActiveWindow.Selection.ShapeRange(1)
+tbl.Top = 120.7499
+tbl.Left = 33.23307
+tbl.Width = 887.813
+tbl.Height = 382.1951
+tbl.Table.Columns(1).Width = 138.3669
+tbl.Table.Columns(2).Width = 276
+tbl.Table.Columns(3).Width = 118.5424
+tbl.Table.Columns(4).Width = 92.05764
+tbl.Table.Columns(5).Width = 262.8461
+
+End Sub
